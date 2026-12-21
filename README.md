@@ -1,3 +1,23 @@
+# Reel-Edit
+
+AI-assisted reel-editing workflows for educators and small creators, by Usama Asif (Learn With Usama Asif).
+
+## Purpose
+
+Reel-Edit documents a practical way for independent teachers and small creators to plan, caption, cut and review short educational reels without a full production team. It grows out of my own PTE teaching reels for Learn With Usama Asif, where one clear tip per video matters more than heavy effects.
+
+## Attribution
+
+Built on Nate Herk's Herk Edit Kit template (https://github.com/nateherkai/herk-edit-kit). The original kit documentation is kept below; my own additions are this introduction, the educator workflow in `docs/educator-workflow.md`, and `ROADMAP.md`.
+
+## Clone
+
+```bash
+git clone https://github.com/khmconsultancy753-max/Reel-Edit.git
+```
+
+---
+
 # Herk Edit Kit
 
 Nate Herk's video-editing kit for **Codex and Claude Code**, built on HyperFrames.
@@ -68,8 +88,8 @@ Chromium. Make `node`, `ffmpeg`, and `ffprobe` available in your terminal.
 Then run these commands in PowerShell, macOS Terminal, or a Linux shell:
 
 ```sh
-git clone https://github.com/nateherkai/herk-edit-kit.git
-cd herk-edit-kit
+git clone https://github.com/khmconsultancy753-max/Reel-Edit.git
+cd Reel-Edit
 npm ci
 npm run setup
 npm test
